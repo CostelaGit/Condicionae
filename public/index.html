@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Condicionae</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">C</span><strong>Condicionae</strong></div>
+    <nav>
+      <button class="nav-link active" data-view="dashboard">Visão geral</button>
+      <button class="nav-link" data-view="maintainer">Mantenedora</button>
+      <button class="nav-link" data-view="users">Usuários e técnicos</button>
+      <button class="nav-link" data-view="clients">Clientes</button>
+      <button class="nav-link" data-view="equipment">Equipamentos</button>
+      <button class="nav-link" data-view="scopes">Tipos e escopos</button>
+      <button class="nav-link" data-view="plans">Planos</button>
+      <button class="nav-link" data-view="visits">Visitas</button>
+      <button class="nav-link" data-view="documents">Documentos</button>
+    </nav>
+  </aside>
+  <main>
+    <header class="topbar">
+      <button id="menu-button" aria-label="Abrir menu">☰</button>
+      <div><strong id="page-title">Visão geral</strong></div>
+      <span class="role-pill">Administrador</span>
+    </header>
+    <div id="app" class="content"></div>
+  </main>
+  <div id="toast" role="status"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
